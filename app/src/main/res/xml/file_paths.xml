@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <files-path name="studio_projects" path="projects/" />
+    <files-path name="studio_originals" path="originals/" />
+    <files-path name="studio_exports" path="exports/" />
+    <cache-path name="studio_cache" path="." />
+</paths>

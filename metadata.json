@@ -1,0 +1,6 @@
+{
+  "name": "Ultra Studio AI",
+  "description": "Mobile AI recording, mixing, mastering, and sound enhancement workstation with real-time DSP, vocal/instrument processing, and multitrack studio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
